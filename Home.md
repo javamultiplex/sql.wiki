@@ -11,6 +11,11 @@ S.No | Query | Syntax |Description
 7 | **Delete Table** | *DELETE FROM table_name [WHERE condition]*|Delete all the rows of the table if *where* clause is absent otherwise deletes specified rows
 8 | **Rename Table** | *ALTER TABLE table_name RENAME TO new_table_name;* | Renames table name 
 9 | **Truncate Table** | *TRUNCATE TABLE table_name;* | Similar to Delete statement without Where clause but it also deletes allocated space for the table
-10 | **Copy Table** | *SELECT * INTO <destination_table> FROM <source_table> *| Copy table from source to destination
+10 | **Copy Table** | *SELECT * INTO <destination_table> FROM <source_table>*| Copy table from source to destination
 11 | **Alter Table** | 1. **Add column** <br/> *ALTER TABLE table_name ADD column_name column-definition;*<br/> 2. **Modify column** <br/> *ALTER TABLE table_name MODIFY column_name column_type;* <br/> 3. **Drop column** <br/> *ALTER TABLE table_name DROP COLUMN column_name;* <br/> 4. **Rename column** <br/> *ALTER TABLE table_name RENAME COLUMN old_name to new_name;* | Add, update, drop and rename column
 12 | **Select Table** | *SELECT expressions FROM tables <br/>[WHERE Clause]<br/> [GROUP BY Clause]<br/> [HAVING Clause]<br/> [ORDER BY Clause] ;* | Select data from the table, *WHERE*, *GROUP BY*, *HAVING* and *ORDER BY* clauses are optional
+13 | **Select Unique** | *SELECT UNIQUE column_name FROM table_name;* <br/>or<br/> *SELECT DISTINCT column_name FROM table_name;* | Select distinct column names from the given table
+14 | **Select Count** | *SELECT COUNT(expression) FROM tables WHERE conditions;*| 1. If expression value is * then in counting it includes **Null** fields also <br/> 2. If expression value is ***DISTINCT column_name*** then it counts only unique records <br/> 3. If expression value is ***column_name*** then in counting it not includes **Null** fields
+15 | **Select Top** | *SELECT TOP n * FROM table_name;* | Selects top n records from the table
+16 | **Select First** | *SELECT FIRST(column_name) FROM table_name;* | Select first record from given column and table<BR/> **Note: Only possible in MS Access DB**
+17 | **Select LAST** | **MS ACCESS**<br/>*SELECT LAST (column_name) FROM table_name*<br/>**Oracle**<br/>*SELECT column_name FROM table_name ORDER BY column_name DESC WHERE ROWNUM <=1;*<br/>**My SQL**<br/>*SELECT column_name FROM table_name ORDER BY column_name DESC LIMIT 1;* | Select last record from given column and table
