@@ -23,3 +23,5 @@ S.No | Query | Syntax |Description
 19 | **Order By** | *SELECT expressions FROM tables WHERE conditions ORDER BY expression [ASC \| DESC];*|Sort data in ascending to descending order based on one or more columns, be default it sorts in ascending order
 20 | **Insert** | 1. **With Columns**<br/>*INSERT INTO TABLE_NAME [(col1, col2, col3,.... col N)] VALUES (value1, value2, value 3, .... Value N);*<br/>2. **Without Columns** <br/> *INSERT INTO TABLE_NAME VALUES (value1, value2, value 3, .... Value N);* <br/> 3. **Using Select**<br/>*INSERT INTO table_name [(column1, column2, .... column)] SELECT column1, column2, .... Column N FROM table_name [WHERE condition];* | Insert data into table using different approaches
 21 | **Update** | *UPDATE table_name SET [column_name1= value1,... column_nameN = valueN] [WHERE condition]*|Update one or more columns
+22 | **Create View** | *CREATE VIEW view_name AS SELECT columns FROM tables WHERE conditions;*| The SQL view is a table that doesn't physically exist. it is only a virtual table.
+23 | **Drop View** | *DROP VIEW view_name;* | Permanently deleting view
