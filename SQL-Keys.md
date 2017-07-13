@@ -10,7 +10,7 @@
 8. #### [Super Key](#s-k)
 ***
 
-1. ### Primary Key:
+1. ### <a name="p-k"></a>Primary Key:
 
 A column or columns is called primary key (PK) that uniquely identifies each row in the table. When multiple columns are used as a primary key, it is known as composite primary key. In designing the composite primary key, you should use as few columns as possible. It is good for storage and performance both, the more columns you use for primary key the more storage space you require.
 
@@ -64,7 +64,7 @@ A column or columns is called primary key (PK) that uniquely identifies each row
 
 *** 
 
-2. ### Foreign Key:
+2. ### <a name="f-k"></a>Foreign Key:
 
 Foreign key is a field or a column that is used to establish a link between two tables. In simple words we can say that, a foreign key in one table used to point primary key in another table.
 
@@ -96,7 +96,7 @@ Foreign key is a field or a column that is used to establish a link between two 
 
 ***
 
-3. ### Difference between Foreign Key and Primary Key?
+3. ### <a name="diff-p-f"></a>Difference between Foreign Key and Primary Key?
 
 
 S.No | Primary Key | Foreign Key
@@ -106,7 +106,7 @@ S.No | Primary Key | Foreign Key
 3| it Uniquely identify records | It is field in a table that is primary key in another table
 4| There is only one Primary key in a table | There can be more than one Foreign keys in a table
 
-4. ### Unique Key:
+4. ### <a name="u-k"></a>Unique Key:
 
 
 A unique key is a set of one or more than one fields/columns of a table that uniquely identify a record in a database table. There is an automatically defined unique key constraint within a primary key constraint.
@@ -150,7 +150,7 @@ A unique key is a set of one or more than one fields/columns of a table that uni
   *ALTER TABLE students  <BR/>DROP CONSTRAINT uc_studentID*|*ALTER TABLE students <BR/>DROP INDEX uc_studentID*
 ***
 
-5. ### Difference between Primary key and Unique key?
+5. ### <a name="diff-p-u"></a>Difference between Primary key and Unique key?
 
 
 S.No | Primary Key | Unique Key
@@ -160,7 +160,7 @@ S.No | Primary Key | Unique Key
 
 ***
 
-6. ### Candidate Key
+6. ### <a name="c-k"></a>Candidate Key
 
 
 A candidate key is a column, or set of columns, in a table that can uniquely identify any database record without referring to any other data. Each table may have one or more candidate keys, but one candidate key is unique, and it is called the primary key. This is usually the best among the candidate keys to use for identification.
@@ -169,14 +169,14 @@ When a key is composed of more than one column, it is known as a composite key.
 
 ***
 
-7. ### Alternate Key
+7. ### <a name="a-k"></a>Alternate Key
 
 
 An alternate key is just a candidate key that has not been selected as the primary key.
 
 ***
 
-8. ### Super Key
+8. ### <a name="s-k"></a>Super Key
 
 
 The set of attributes which can uniquely identify a record is known as Super Key.
