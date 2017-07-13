@@ -25,3 +25,8 @@ S.No | Query | Syntax |Description
 21 | **Update** | *UPDATE table_name SET [column_name1= value1,... column_nameN = valueN] [WHERE condition]*|Update one or more columns
 22 | **Create View** | *CREATE VIEW view_name AS SELECT columns FROM tables WHERE conditions;*| The SQL view is a table that doesn't physically exist. it is only a virtual table.
 23 | **Drop View** | *DROP VIEW view_name;* | Permanently deleting view
+24 | **Inner Join** | *SELECT table1.column1, table2.column2... FROM table1 INNER JOIN table2 ON table1.common_field = table2.common_field;* | Joining two tables based on common fields. This is also known as EQUIJOIN
+25 | **Left Join** | *SELECT table1.column1, table2.column2.... FROM table1 LEFTJOIN table2 ON table1.common_field= table2.common_field;* | This join returns all the rows from left table combine with the matching rows of the right table. If you get no matching in the right table it returns NULL values.
+26 | **Right Join** | *SELECT table1.column1, table2.column2..... FROM table1 RIGHT JOIN table2 ON table1.common_field= table2.common_field;* | This join returns all the rows from right table are combined with the matching rows of left table .If you get no column matching in the left table .it returns null value.
+27 | **Full Join** | *SELECT table1.column1, table2.column2... FROM table1 FULL JOIN table2 ON table1.common_field = table2.common_field;* | The SQL FULL JOIN combines the results of both left and right outer joins.
+28 | **Cross Join** | *SELECT * FROM [TABLE1] CROSS JOIN [TABLE2];* | When each row of first table is combined with each row from the second table, known as Cartesian join or cross join.
