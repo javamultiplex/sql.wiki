@@ -1,13 +1,13 @@
 # Topics
 
-1. #### [Primary Key](#primary-key)
-2. #### [Foreign Key](#foreign-key)
-3. #### Difference between Primary Key and Foreign Key?
-4. #### Unique Key
-5. #### Difference between Primary Key and Unique Key?
-6. #### Candidate Key
-7. #### Alternate Key
-8. #### Super Key
+1. #### [Primary Key](#p-k)
+2. #### [Foreign Key](#f-k)
+3. #### [Difference between Primary Key and Foreign Key?](#diff-p-f)
+4. #### [Unique Key](#u-k)
+5. #### [Difference between Primary Key and Unique Key?](#diff-p-u)
+6. #### [Candidate Key](#c-k)
+7. #### [Alternate Key](#a-k)
+8. #### [Super Key](#s-k)
 ***
 
 1. ### Primary Key:
