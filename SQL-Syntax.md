@@ -1,4 +1,4 @@
-# Syntax
+# SQL Syntax and Description
 
 S.No | Query | Syntax |Description
 -----|------|---------|-----------
