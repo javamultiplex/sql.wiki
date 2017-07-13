@@ -2,12 +2,13 @@
 
 1. #### Primary key
 2. #### Foreign Key
-3. #### Composite Key
-4. #### Unique Key
-5. #### Alternate Key
+3. #### Difference between Primary Key and Foreign Key?
+4. #### Composite Key
+5. #### Unique Key
+6. #### Alternate Key
+***
 
-
-### Primary Key:
+1. ### Primary Key:
 
 A column or columns is called primary key (PK) that uniquely identifies each row in the table. When multiple columns are used as a primary key, it is known as composite primary key. In designing the composite primary key, you should use as few columns as possible. It is good for storage and performance both, the more columns you use for primary key the more storage space you require.
 
@@ -58,8 +59,47 @@ A column or columns is called primary key (PK) that uniquely identifies each row
   Oracle | MySQL
   ------|-------
   *ALTER TABLE students  <br/> DROP CONSTRAINT pk_StudentID*|*ALTER TABLE students <br/>DROP PRIMARY KEY*
- 
 
-### Foreign Key:
+*** 
+
+2. ### Foreign Key:
 
 Foreign key is a field or a column that is used to establish a link between two tables. In simple words we can say that, a foreign key in one table used to point primary key in another table.
+
+#### Queries:
+
+* CREATE
+
+  ORACLE | MySQL
+  -------|-----
+  *CREATE TABLE Orders <BR/>(  <BR/>O_Id int NOT NULL PRIMAY KEY,  <BR/>Order_No int NOT NULL,  <BR/>S_Id int FOREIGN KEY REFERENCES persons (S_Id)  <BR/>)*|*CREATE TABLE orders  <BR/>(  <BR/>O_Id int NOT NULL,  <BR/>Order_No  int NOT NULL,  <BR/>S_Id int,  <BR/>PRIMAY KEY (O_Id),  <BR/>FOREIGN KEY (S_Id) REFERENCES Persons (S_Id)  <BR/>)*
+
+* ALTER
+
+  * ADD
+
+      ``` sql
+      ALTER TABLE Orders  
+      ADD CONSTRAINT fk_PerOrders  
+      FOREIGN KEY(S_Id)  
+      REFERENCES Students (S_Id)  
+      ```
+
+  * DROP
+
+    Oracle | MySQL
+    ------|------
+    *ALTER TABLE Orders<BR/> DROP CONSTRAINT fk_PerOrders*|*ALTER TABLE Orders <BR/>DROP FOREIGN KEY fk_PerOrders*
+
+
+***
+
+3. ### Difference between Foreign Key and Primary Key?
+
+S.No | Primary Key | Foreign Key
+-----|------------| -----------
+1| It can't be Null | It can be Null
+2| It is always unique | It can be duplicated
+3| it Uniquely identify records | It is field in a table that is primary key in another table
+4| There is only one Primary key in a table | There can be more than one Foreign keys in a table
+5| By default Primary key creates a clustered index | It not creates any index(clustered or non-clustered)
