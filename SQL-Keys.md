@@ -3,9 +3,11 @@
 1. #### Primary key
 2. #### Foreign Key
 3. #### Difference between Primary Key and Foreign Key?
-4. #### Composite Key
-5. #### Unique Key
-6. #### Alternate Key
+4. #### Unique Key
+5. #### Difference between Primary Key and Unique Key?
+6. #### Candidate Key
+7. #### Alternate Key
+8. #### Super Key
 ***
 
 1. ### Primary Key:
@@ -96,10 +98,88 @@ Foreign key is a field or a column that is used to establish a link between two 
 
 3. ### Difference between Foreign Key and Primary Key?
 
+
 S.No | Primary Key | Foreign Key
 -----|------------| -----------
 1| It can't be Null | It can be Null
 2| It is always unique | It can be duplicated
 3| it Uniquely identify records | It is field in a table that is primary key in another table
 4| There is only one Primary key in a table | There can be more than one Foreign keys in a table
-5| By default Primary key creates a clustered index | It not creates any index(clustered or non-clustered)
+
+4. ### Unique Key:
+
+
+A unique key is a set of one or more than one fields/columns of a table that uniquely identify a record in a database table. There is an automatically defined unique key constraint within a primary key constraint.
+
+#### Queries:
+
+* CREATE
+
+  * One Column:
+    
+    Oracle | MySQL
+    -------|------
+    *CREATE TABLE students  <BR/>(  <BR/>S_Id int NOT NULL UNIQUE,  <BR/>LastName varchar (255) NOT NULL,  <BR/>FirstName varchar (255),  <BR/>City varchar (255)  <BR/>)*|*CREATE TABLE students  <BR/>(  <BR/>S_Id int NOT NULL,  <BR/>LastName varchar (255) NOT NULL,  <BR/>FirstName varchar (255),  <BR/>City varchar (255),  <BR/>UNIQUE (S_Id)  <BR/>)*
+
+  * Multiple columns:
+
+    ``` sql
+    CREATE TABLE students  
+    (  
+    S_Id int NOT NULL,  
+    LastName varchar (255) NOT NULL,  
+    FirstName varchar (255),  
+    City varchar (255),  
+    CONSTRAINT uc_studentId UNIQUE (S_Id, LastName)  
+    )  
+    ```
+
+* ALTER
+
+  * ADD
+
+   One column | Multiple columns
+   -----------|----------------
+   *ALTER TABLE students  <br/>ADD UNIQUE (S_Id)*|*ALTER TABLE students  <br/>ADD CONSTRAINT uc_StudentId UNIQUE  (S_Id, LastName)*  
+
+
+  * DROP
+
+  Oracle | MySQL
+  ------ | -----
+  *ALTER TABLE students  <BR/>DROP CONSTRAINT uc_studentID*|*ALTER TABLE students <BR/>DROP INDEX uc_studentID*
+***
+
+5. ### Difference between Primary key and Unique key?
+
+
+S.No | Primary Key | Unique Key
+------| ------------|----------
+1 | It not accept any Null value | It accepts one Null value
+2 | There is only one Primary key in a table | There are multiple Unique keys in a table 
+
+***
+
+6. ### Candidate Key
+
+
+A candidate key is a column, or set of columns, in a table that can uniquely identify any database record without referring to any other data. Each table may have one or more candidate keys, but one candidate key is unique, and it is called the primary key. This is usually the best among the candidate keys to use for identification.
+
+When a key is composed of more than one column, it is known as a composite key.
+
+***
+
+7. ### Alternate Key
+
+
+An alternate key is just a candidate key that has not been selected as the primary key.
+
+***
+
+8. ### Super Key
+
+
+The set of attributes which can uniquely identify a record is known as Super Key.
+
+1. Adding zero or more attributes to candidate key generates super key.
+2. A candidate key is a super key but vice versa is not true.
