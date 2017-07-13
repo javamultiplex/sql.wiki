@@ -1,7 +1,7 @@
 # Topics
 
-1. #### Primary key
-2. #### Foreign Key
+1. #### [Primary Key](#primary-key)
+2. #### [Foreign Key](#foreign-key)
 3. #### Difference between Primary Key and Foreign Key?
 4. #### Unique Key
 5. #### Difference between Primary Key and Unique Key?
